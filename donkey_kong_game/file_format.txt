@@ -1,0 +1,9 @@
+Steps File Format:
+Random Seed
+Number of key-pressed
+(Pairs of (iteration number,key
+
+Result File Format:
+Number of results
+Pairs of (iteration number,result)
+Pair of (score,result)
